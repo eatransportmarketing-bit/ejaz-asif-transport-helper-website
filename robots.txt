@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ejaz-asif-transport-helper-ttax.netlify.app/sitemap.xml
